@@ -4,6 +4,8 @@
 
 Live-tested on **2026-11-27 (UTC)** from a Korean IP with plain `requests`, no login and no API key. The collected sample in `samples/mydramalist_sample.csv` holds **25 real rows** from that run.
 
+The complete research record for **all 16 platforms** that were probed (including the ones that are blocked and why) is in [`docs/ALL_PLATFORMS_TESTED.md`](docs/ALL_PLATFORMS_TESTED.md).
+
 ### What it collects
 
 MyDramaList is the largest English-language K-drama community; its reviews are where international viewers argue about Korean dramas episode by episode, and the helpful-vote count gives a real ranking signal.
